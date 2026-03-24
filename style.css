@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #2a5d5a;
+}
+
+.title {
+  width: 636px;
+  color: white;
+  font-weight: 700;
+  font-size: 64px;
+  background-color: #311313;
+  text-align: center;
+  margin: 0 auto;
+  padding: 25px;
+  margin-top: 22px;
+}
+
+.container {
+  width: 1000px;
+  background-color: #000000;
+  border: 10px solid #ff0606;
+  margin: 61px auto;
+  padding: 50px;
+}
+
+.content {
+  background-color: #1fe8b7;
+  padding: 54px 40px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.tepa {
+  margin-top: 30px;
+}
